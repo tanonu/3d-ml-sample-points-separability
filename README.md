@@ -5,6 +5,6 @@ that features a 3D scenario of data points with a high separability.
 
 HTML: [https://tanonu.github.io/3d-ml-sample-points-separability/](https://tanonu.github.io/3d-ml-sample-points-separability/)
 
-![3D Data Point Cloud of 2 Classes](.screenshot.png)
+![3D Data Point Cloud of 2 Classes](./screenshot.png)
 
 Supporting material for: [https://tanonu.github.io/educational-pipelines/](https://tanonu.github.io/educational-pipelines/)
